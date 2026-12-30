@@ -13,7 +13,7 @@ st.set_page_config(
 
 GROQ_API_KEY = st.secrets["GROQ_API_KEY"]
 PDF_PATH = "Sameer_Chatbot_Corporate_AI_Manual.pdf"
-MODEL_NAME = "llama-3.1-8b-instant"
+MODEL_NAME = "openai/gpt-oss-20b"
 
 
 # -------------------- CUSTOM STYLING --------------------
@@ -298,7 +298,7 @@ with st.sidebar:
     st.markdown("---")
     st.markdown("""
     <div class="info-card">
-        <b>Model:</b> llama-3.1-8b-instant<br>
+        <b>Model:</b> openai/gpt-oss-20b<br>
         <b>Status:</b> Ready to help 💬
     </div>
     """, unsafe_allow_html=True)
